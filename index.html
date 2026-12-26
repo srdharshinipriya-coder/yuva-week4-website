@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio website published with GitHub Pages for Week 4 Web Development Internship task." />
+  <title>Dharshinipriya | Web Developer Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary Navigation">
+      <a href="#home" class="logo">Dharshinipriya<span>.</span></a>
+      <button id="menuToggle" class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <ul id="navLinks" class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero container">
+      <div class="hero-content">
+        <p class="tagline">AI & Data Science Student | Full-Stack Enthusiast</p>
+        <h1>Building Clean &amp; Responsive Web Experiences</h1>
+        <p class="subtitle">
+          Welcome to my live portfolio hosted on GitHub Pages. Explore my projects, skills, and web development journey.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section container">
+      <h2>About Me</h2>
+      <p>
+        I am passionate about building fast, accessible, and user-friendly websites using HTML, CSS, JavaScript, and Python. 
+        This website was deployed live using GitHub Pages and tested across desktop and mobile devices.
+      </p>
+      <div class="skills-grid">
+        <div class="skill-card">HTML5 &amp; Semantic Markup</div>
+        <div class="skill-card">CSS3 &amp; Responsive Layouts</div>
+        <div class="skill-card">JavaScript (ES6+)</div>
+        <div class="skill-card">Python &amp; SQL</div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section container">
+      <h2>Featured Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <h3>AI Traffic Density Estimation</h3>
+          <p>A smart city mini-project using CNN to classify road traffic conditions through a Flask and HTML/CSS interface.</p>
+          <span class="badge">AI / Web</span>
+        </article>
+        <article class="project-card">
+          <h3>Smart Doc Assistant</h3>
+          <p>An interactive conversational web prototype designed to assist users with quick document understanding.</p>
+          <span class="badge">UI Prototype</span>
+        </article>
+        <article class="project-card">
+          <h3>Personal Portfolio Website</h3>
+          <p>A lightweight, mobile-first portfolio website deployed freely on GitHub Pages with clean accessibility practices.</p>
+          <span class="badge">HTML / CSS / JS</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section container">
+      <h2>Contact</h2>
+      <p>Have a question or want to connect? Send a message below.</p>
+      <form id="contactForm" class="contact-form">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your Name" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Dharshinipriya. Deployed on GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
